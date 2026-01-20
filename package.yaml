@@ -1,0 +1,39 @@
+name:                project-euler
+version:             0.1.0.0
+github:              "jianwei-sun/project-euler"
+license:             BSD3
+author:              "Jianwei Sun"
+maintainer:          "jian58sun@gmail.com"
+copyright:           "2026 Jianwei Sun"
+
+extra-source-files:
+- README.md
+
+description:         Solutions to Project Euler problems in Haskell
+
+dependencies:
+- base >= 4.7 && < 5
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wincomplete-uni-patterns
+- -Wmissing-export-lists
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+
+executables:
+  problem001:
+    main:                Main.hs
+    source-dirs:         problems/001
+
+  problem002:
+    main:                Main.hs
+    source-dirs:         problems/002
+
+  problem003:
+    main:                Main.hs
+    source-dirs:         problems/003
